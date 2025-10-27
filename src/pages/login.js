@@ -38,12 +38,12 @@ export default function Login() {
   const toast = useToast();
 
   const bgGradient = useColorModeValue(
-    "linear(to-br, brand.50, brand.100, gray.50)",
-    "linear(to-br, gray.900, gray.800)"
+    "linear(to-br, warm.50, warm.100, warm.200)",
+    "linear(to-br, charcoal.900, charcoal.800)"
   );
 
-  const cardBg = useColorModeValue("white", "gray.800");
-  const borderColor = useColorModeValue("gray.200", "gray.600");
+  const cardBg = useColorModeValue("warm.50", "charcoal.800");
+  const borderColor = useColorModeValue("warm.200", "charcoal.600");
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -84,7 +84,7 @@ export default function Login() {
         width="200%"
         height="200%"
         opacity={0.1}
-        bgGradient="radial(circle, brand.400 1px, transparent 1px)"
+        bgGradient="radial(circle, warm.300 1px, transparent 1px)"
         bgSize="50px 50px"
         animation="float 20s ease-in-out infinite"
       />
@@ -98,23 +98,23 @@ export default function Login() {
                 <Box
                   p={4}
                   borderRadius="full"
-                  bg="white"
+                  bg="warm.50"
                   boxShadow="xl"
                   border="4px solid"
-                  borderColor="brand.100"
+                  borderColor="warm.200"
                 >
-                  <Icon as={FiMail} boxSize={8} color="brand.500" />
+                  <Icon as={FiMail} boxSize={8} color="charcoal.500" />
                 </Box>
                 <VStack spacing={2}>
                   <Heading
                     size="xl"
-                    color="gray.800"
+                    color="charcoal.500"
                     fontWeight="700"
                     letterSpacing="-0.02em"
                   >
                     Welcome back
                   </Heading>
-                  <Text color="gray.600" fontSize="lg">
+                  <Text color="warm.600" fontSize="lg">
                     Sign in to continue your journey
                   </Text>
                 </VStack>
@@ -131,7 +131,7 @@ export default function Login() {
                 border="1px solid"
                 borderColor={borderColor}
                 backdropFilter="blur(10px)"
-                bgGradient="linear(to-br, white, gray.50)"
+                bgGradient="linear(to-br, warm.50, warm.100)"
                 position="relative"
                 _before={{
                   content: '""',
@@ -140,7 +140,7 @@ export default function Login() {
                   left: 0,
                   right: 0,
                   height: "4px",
-                  bgGradient: "linear(to-r, brand.400, brand.600)",
+                  bgGradient: "linear(to-r, warm.300, charcoal.500)",
                   borderRadius: "2xl 2xl 0 0",
                 }}
               >
@@ -166,7 +166,7 @@ export default function Login() {
                       <Box w="full">
                         <Text
                           fontSize="sm"
-                          color="gray.600"
+                          color="warm.600"
                           mb={2}
                           fontWeight="500"
                         >
@@ -174,7 +174,7 @@ export default function Login() {
                         </Text>
                         <InputGroup>
                           <InputLeftElement pointerEvents="none">
-                            <Icon as={FiMail} color="gray.400" />
+                            <Icon as={FiMail} color="warm.400" />
                           </InputLeftElement>
                           <Input
                             type="email"
@@ -184,14 +184,14 @@ export default function Login() {
                             size="lg"
                             borderRadius="lg"
                             border="2px solid"
-                            borderColor="gray.200"
-                            bg="white"
+                            borderColor="warm.200"
+                            bg="warm.50"
                             _focus={{
-                              borderColor: "brand.500",
-                              boxShadow: "0 0 0 3px rgba(14, 165, 233, 0.1)",
+                              borderColor: "charcoal.500",
+                              boxShadow: "0 0 0 3px rgba(26, 26, 26, 0.1)",
                             }}
                             _hover={{
-                              borderColor: "brand.300",
+                              borderColor: "warm.300",
                             }}
                             transition="all 0.2s"
                             required
@@ -203,7 +203,7 @@ export default function Login() {
                       <Box w="full">
                         <Text
                           fontSize="sm"
-                          color="gray.600"
+                          color="warm.600"
                           mb={2}
                           fontWeight="500"
                         >
@@ -211,7 +211,7 @@ export default function Login() {
                         </Text>
                         <InputGroup>
                           <InputLeftElement pointerEvents="none">
-                            <Icon as={FiLock} color="gray.400" />
+                            <Icon as={FiLock} color="warm.400" />
                           </InputLeftElement>
                           <Input
                             type={showPassword ? "text" : "password"}
@@ -221,14 +221,14 @@ export default function Login() {
                             size="lg"
                             borderRadius="lg"
                             border="2px solid"
-                            borderColor="gray.200"
-                            bg="white"
+                            borderColor="warm.200"
+                            bg="warm.50"
                             _focus={{
-                              borderColor: "brand.500",
-                              boxShadow: "0 0 0 3px rgba(14, 165, 233, 0.1)",
+                              borderColor: "charcoal.500",
+                              boxShadow: "0 0 0 3px rgba(26, 26, 26, 0.1)",
                             }}
                             _hover={{
-                              borderColor: "brand.300",
+                              borderColor: "warm.300",
                             }}
                             transition="all 0.2s"
                             required
@@ -241,8 +241,8 @@ export default function Login() {
                             top="50%"
                             transform="translateY(-50%)"
                             onClick={() => setShowPassword(!showPassword)}
-                            color="gray.400"
-                            _hover={{ color: "brand.500" }}
+                            color="warm.400"
+                            _hover={{ color: "charcoal.500" }}
                           >
                             <Icon as={showPassword ? FiEyeOff : FiEye} />
                           </Button>
@@ -253,7 +253,7 @@ export default function Login() {
                     {/* Submit Button */}
                     <Button
                       type="submit"
-                      colorScheme="brand"
+                      colorScheme="charcoal"
                       size="lg"
                       w="full"
                       isLoading={loading}
@@ -262,9 +262,10 @@ export default function Login() {
                       fontWeight="600"
                       fontSize="md"
                       py={6}
-                      bgGradient="linear(to-r, brand.500, brand.600)"
+                      bg="charcoal.500"
+                      color="warm.50"
                       _hover={{
-                        bgGradient: "linear(to-r, brand.600, brand.700)",
+                        bg: "charcoal.600",
                         transform: "translateY(-2px)",
                         boxShadow: "xl",
                       }}
@@ -279,7 +280,7 @@ export default function Login() {
                     {/* Divider */}
                     <HStack w="full">
                       <Divider />
-                      <Text fontSize="sm" color="gray.500" px={4}>
+                      <Text fontSize="sm" color="warm.500" px={4}>
                         or
                       </Text>
                       <Divider />
@@ -292,10 +293,11 @@ export default function Login() {
                         size="lg"
                         w="full"
                         borderRadius="lg"
-                        borderColor="gray.300"
+                        borderColor="warm.300"
+                        color="charcoal.500"
                         _hover={{
-                          borderColor: "brand.400",
-                          bg: "brand.50",
+                          borderColor: "charcoal.500",
+                          bg: "warm.100",
                           transform: "translateY(-1px)",
                         }}
                         transition="all 0.2s"
@@ -304,7 +306,7 @@ export default function Login() {
                           <Box
                             w={5}
                             h={5}
-                            bgGradient="linear(to-r, red.400, red.600)"
+                            bgGradient="linear(to-r, warm.400, warm.600)"
                             borderRadius="sm"
                           />
                           <Text>Continue with Google</Text>
@@ -319,15 +321,15 @@ export default function Login() {
             {/* Sign Up Link */}
             <Fade in={true} delay={0.8}>
               <Box textAlign="center">
-                <Text color="gray.600">
+                <Text color="warm.600">
                   Don't have an account?{" "}
                   <Link
                     href="/register"
-                    color="brand.500"
+                    color="charcoal.500"
                     fontWeight="600"
                     _hover={{
                       textDecoration: "underline",
-                      color: "brand.600",
+                      color: "charcoal.600",
                     }}
                     transition="color 0.2s"
                   >

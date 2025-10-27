@@ -48,12 +48,12 @@ export default function Register() {
   const toast = useToast();
 
   const bgGradient = useColorModeValue(
-    "linear(to-br, brand.50, brand.100, gray.50)",
-    "linear(to-br, gray.900, gray.800)"
+    "linear(to-br, warm.50, warm.100, warm.200)",
+    "linear(to-br, charcoal.900, charcoal.800)"
   );
 
-  const cardBg = useColorModeValue("white", "gray.800");
-  const borderColor = useColorModeValue("gray.200", "gray.600");
+  const cardBg = useColorModeValue("warm.50", "charcoal.800");
+  const borderColor = useColorModeValue("warm.200", "charcoal.600");
 
   // Password strength calculation
   const getPasswordStrength = (password) => {
@@ -121,7 +121,7 @@ export default function Register() {
         width="200%"
         height="200%"
         opacity={0.1}
-        bgGradient="radial(circle, brand.400 1px, transparent 1px)"
+        bgGradient="radial(circle, warm.300 1px, transparent 1px)"
         bgSize="50px 50px"
         animation="float 20s ease-in-out infinite reverse"
       />
@@ -135,23 +135,23 @@ export default function Register() {
                 <Box
                   p={4}
                   borderRadius="full"
-                  bg="white"
+                  bg="warm.50"
                   boxShadow="xl"
                   border="4px solid"
-                  borderColor="brand.100"
+                  borderColor="warm.200"
                 >
-                  <Icon as={FiUser} boxSize={8} color="brand.500" />
+                  <Icon as={FiUser} boxSize={8} color="charcoal.500" />
                 </Box>
                 <VStack spacing={2}>
                   <Heading
                     size="xl"
-                    color="gray.800"
+                    color="charcoal.500"
                     fontWeight="700"
                     letterSpacing="-0.02em"
                   >
                     Create account
                   </Heading>
-                  <Text color="gray.600" fontSize="lg">
+                  <Text color="warm.600" fontSize="lg">
                     Join us and start your journey
                   </Text>
                 </VStack>
@@ -168,7 +168,7 @@ export default function Register() {
                 border="1px solid"
                 borderColor={borderColor}
                 backdropFilter="blur(10px)"
-                bgGradient="linear(to-br, white, gray.50)"
+                bgGradient="linear(to-br, warm.50, warm.100)"
                 position="relative"
                 _before={{
                   content: '""',
@@ -177,7 +177,7 @@ export default function Register() {
                   left: 0,
                   right: 0,
                   height: "4px",
-                  bgGradient: "linear(to-r, brand.400, brand.600)",
+                  bgGradient: "linear(to-r, warm.300, charcoal.500)",
                   borderRadius: "2xl 2xl 0 0",
                 }}
               >
@@ -203,7 +203,7 @@ export default function Register() {
                       <Box w="full">
                         <Text
                           fontSize="sm"
-                          color="gray.600"
+                          color="warm.600"
                           mb={2}
                           fontWeight="500"
                         >
@@ -211,7 +211,7 @@ export default function Register() {
                         </Text>
                         <InputGroup>
                           <InputLeftElement pointerEvents="none">
-                            <Icon as={FiUser} color="gray.400" />
+                            <Icon as={FiUser} color="warm.400" />
                           </InputLeftElement>
                           <Input
                             type="text"
@@ -221,14 +221,14 @@ export default function Register() {
                             size="lg"
                             borderRadius="lg"
                             border="2px solid"
-                            borderColor="gray.200"
-                            bg="white"
+                            borderColor="warm.200"
+                            bg="warm.50"
                             _focus={{
-                              borderColor: "brand.500",
-                              boxShadow: "0 0 0 3px rgba(14, 165, 233, 0.1)",
+                              borderColor: "charcoal.500",
+                              boxShadow: "0 0 0 3px rgba(26, 26, 26, 0.1)",
                             }}
                             _hover={{
-                              borderColor: "brand.300",
+                              borderColor: "warm.300",
                             }}
                             transition="all 0.2s"
                             required
@@ -240,7 +240,7 @@ export default function Register() {
                       <Box w="full">
                         <Text
                           fontSize="sm"
-                          color="gray.600"
+                          color="warm.600"
                           mb={2}
                           fontWeight="500"
                         >
@@ -248,7 +248,7 @@ export default function Register() {
                         </Text>
                         <InputGroup>
                           <InputLeftElement pointerEvents="none">
-                            <Icon as={FiMail} color="gray.400" />
+                            <Icon as={FiMail} color="warm.400" />
                           </InputLeftElement>
                           <Input
                             type="email"
@@ -258,14 +258,14 @@ export default function Register() {
                             size="lg"
                             borderRadius="lg"
                             border="2px solid"
-                            borderColor="gray.200"
-                            bg="white"
+                            borderColor="warm.200"
+                            bg="warm.50"
                             _focus={{
-                              borderColor: "brand.500",
-                              boxShadow: "0 0 0 3px rgba(14, 165, 233, 0.1)",
+                              borderColor: "charcoal.500",
+                              boxShadow: "0 0 0 3px rgba(26, 26, 26, 0.1)",
                             }}
                             _hover={{
-                              borderColor: "brand.300",
+                              borderColor: "warm.300",
                             }}
                             transition="all 0.2s"
                             required
@@ -277,7 +277,7 @@ export default function Register() {
                       <Box w="full">
                         <Text
                           fontSize="sm"
-                          color="gray.600"
+                          color="warm.600"
                           mb={2}
                           fontWeight="500"
                         >
@@ -285,7 +285,7 @@ export default function Register() {
                         </Text>
                         <InputGroup>
                           <InputLeftElement pointerEvents="none">
-                            <Icon as={FiLock} color="gray.400" />
+                            <Icon as={FiLock} color="warm.400" />
                           </InputLeftElement>
                           <Input
                             type={showPassword ? "text" : "password"}
@@ -295,14 +295,14 @@ export default function Register() {
                             size="lg"
                             borderRadius="lg"
                             border="2px solid"
-                            borderColor="gray.200"
-                            bg="white"
+                            borderColor="warm.200"
+                            bg="warm.50"
                             _focus={{
-                              borderColor: "brand.500",
-                              boxShadow: "0 0 0 3px rgba(14, 165, 233, 0.1)",
+                              borderColor: "charcoal.500",
+                              boxShadow: "0 0 0 3px rgba(26, 26, 26, 0.1)",
                             }}
                             _hover={{
-                              borderColor: "brand.300",
+                              borderColor: "warm.300",
                             }}
                             transition="all 0.2s"
                             required
@@ -356,7 +356,7 @@ export default function Register() {
                       <Box w="full">
                         <Text
                           fontSize="sm"
-                          color="gray.600"
+                          color="warm.600"
                           mb={2}
                           fontWeight="500"
                         >
@@ -364,7 +364,7 @@ export default function Register() {
                         </Text>
                         <InputGroup>
                           <InputLeftElement pointerEvents="none">
-                            <Icon as={FiLock} color="gray.400" />
+                            <Icon as={FiLock} color="warm.400" />
                           </InputLeftElement>
                           <Input
                             type={showConfirmPassword ? "text" : "password"}
@@ -442,7 +442,7 @@ export default function Register() {
                     {/* Submit Button */}
                     <Button
                       type="submit"
-                      colorScheme="brand"
+                      colorScheme="charcoal"
                       size="lg"
                       w="full"
                       isLoading={loading}
@@ -451,9 +451,10 @@ export default function Register() {
                       fontWeight="600"
                       fontSize="md"
                       py={6}
-                      bgGradient="linear(to-r, brand.500, brand.600)"
+                      bg="charcoal.500"
+                      color="warm.50"
                       _hover={{
-                        bgGradient: "linear(to-r, brand.600, brand.700)",
+                        bg: "charcoal.600",
                         transform: "translateY(-2px)",
                         boxShadow: "xl",
                       }}
@@ -487,15 +488,15 @@ export default function Register() {
             {/* Sign In Link */}
             <Fade in={true} delay={0.8}>
               <Box textAlign="center">
-                <Text color="gray.600">
+                <Text color="warm.600">
                   Already have an account?{" "}
                   <Link
                     href="/login"
-                    color="brand.500"
+                    color="charcoal.500"
                     fontWeight="600"
                     _hover={{
                       textDecoration: "underline",
-                      color: "brand.600",
+                      color: "charcoal.600",
                     }}
                     transition="color 0.2s"
                   >
